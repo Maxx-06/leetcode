@@ -14,13 +14,12 @@ class Solution {
         ListNode prev = null;
 
         while(current != null){
-            ListNode nodeAtCurrent = current;
-            ListNode nodeAfterCurrent = current.next;
-            current.next = prev;
-            current = nodeAfterCurrent;
 
-            prev = nodeAtCurrent;
+            ListNode nodeAfterCurrent = current.next; // storing node after current coz link will be broken to avoid loosing rest of linked list
 
+            current.next = prev; // connecting current node to prev node 
+            prev = current; // move prev node to current node  
+            current = nodeAfterCurrent; // finally move current node to next node 
 
         }
         head = prev;
