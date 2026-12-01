@@ -20,9 +20,9 @@ class Solution {
         int min_price = prices[0];
         int max_profite = 0;
         for(int i=1; i<prices.length; i++){
-           int diff = prices[i] - min_price;
+        //    int diff = prices[i] - min_price;
 
-           max_profite = Math.max(max_profite, diff);
+           max_profite = Math.max(max_profite, prices[i] - min_price);
 
            min_price = Math.min(min_price, prices[i]);
            
