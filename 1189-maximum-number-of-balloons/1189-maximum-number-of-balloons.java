@@ -39,7 +39,7 @@ class Solution {
             arr[text.charAt(i) - 'a']++;
         }
 
-        String str = "balloon";
+        // String str = "balloon";
         // b -> 1
         // a -> 1
         // l -> 2
