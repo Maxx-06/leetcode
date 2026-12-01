@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Maxx-06/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Maxx-06/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Maxx-06/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0206-reverse-linked-list](https://github.com/Maxx-06/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Maxx-06/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Maxx-06/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Counting
@@ -307,4 +308,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Maxx-06/leetcode/tree/master/0409-longest-palindrome) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Maxx-06/leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
