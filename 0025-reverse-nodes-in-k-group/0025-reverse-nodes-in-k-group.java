@@ -1,0 +1,40 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
+class Solution {
+    public static ListNode reverse(ListNode head, int k) {
+        int count = 0;
+        ListNode temp = head;
+        while( temp != null && count < k) {
+            temp = temp.next;
+            count++;
+        }
+
+        if(count < k) {
+            return head;
+        }
+
+        ListNode prev = null;
+        ListNode curr = head;
+
+        for(int i=0; i<k; i++) {
+            temp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = temp;
+        }
+        head.next = reverse(curr, k);
+        return prev;
+    }
+    public ListNode reverseKGroup(ListNode head, int k) {
+        head = reverse(head, k);
+        return head;
+    }
+}
