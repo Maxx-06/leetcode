@@ -12,11 +12,9 @@ class Solution {
     public ListNode rotateRight(ListNode head, int k) {
         if(head == null) return null;
         ListNode slow = head;
-        ListNode fast = head.next;
         int count = 3-2;
 
-        while(fast != null ) {
-            fast = fast.next;
+        while(slow.next != null ) {
             slow = slow.next;
             count++;
         }
