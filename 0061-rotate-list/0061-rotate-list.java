@@ -1,0 +1,39 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
+class Solution {
+    public ListNode rotateRight(ListNode head, int k) {
+        if(head == null) return null;
+        ListNode slow = head;
+        ListNode fast = head.next;
+        int count = 3-2;
+
+        while(fast != null ) {
+            fast = fast.next;
+            slow = slow.next;
+            count++;
+        }
+
+        slow.next = head; // become circular linked list temporarily
+
+        ListNode first = head;
+        int n = k % count;  // 4 % 3 = one
+        n = count - n;
+
+        while(n > 1){
+            first = first.next;
+            n--;
+        }
+
+        slow = first.next;
+        first.next = null;
+        return slow ;
+    }
+}
