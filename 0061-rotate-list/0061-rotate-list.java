@@ -21,7 +21,7 @@ class Solution {
             count++;
         }
 
-        if (count == k) return head;
+        if (k%count == 0) return head;
 
         slow.next = head; // become circular linked list temporarily
 
