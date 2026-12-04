@@ -21,12 +21,15 @@ class Solution {
             count++;
         }
 
-        if (k%count == 0) return head;
+        
+
+        int n = k % count;  // 4 % 3 = one
+        if(n==0) return head;
 
         slow.next = head; // become circular linked list temporarily
-
         ListNode first = head;
-        int n = k % count;  // 4 % 3 = one
+
+
         n = count - n;
 
         while(n > 1){
