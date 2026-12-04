@@ -21,6 +21,8 @@ class Solution {
             count++;
         }
 
+        if (count == k) return head;
+
         slow.next = head; // become circular linked list temporarily
 
         ListNode first = head;
