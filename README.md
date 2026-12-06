@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Maxx-06/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Maxx-06/leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Maxx-06/leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Maxx-06/leetcode/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Maxx-06/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Maxx-06/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Maxx-06/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Maxx-06/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Maxx-06/leetcode/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Maxx-06/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Maxx-06/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Maxx-06/leetcode/tree/master/0268-missing-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Maxx-06/leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -354,4 +356,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Maxx-06/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Maxx-06/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
