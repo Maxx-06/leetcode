@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Maxx-06/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Maxx-06/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1480-running-sum-of-1d-array](https://github.com/Maxx-06/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Maxx-06/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Maxx-06/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Maxx-06/leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 ## Bit Manipulation
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Maxx-06/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Maxx-06/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/Maxx-06/leetcode/tree/master/1189-maximum-number-of-balloons) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Maxx-06/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Sorting
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Maxx-06/leetcode/tree/master/0389-find-the-difference) |
 | [0973-k-closest-points-to-origin](https://github.com/Maxx-06/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/Maxx-06/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Maxx-06/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 ## String
 |  |
 | ------- |
