@@ -12,10 +12,15 @@ class Solution {
 
         // Min Heap with custom comparator
         PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> {
-            if (!freq.get(a).equals(freq.get(b))) {
-                return freq.get(a) - freq.get(b);
+
+            int freqA = freq.get(a);
+            int freqB = freq.get(b);
+
+            if (freqA == freqB) {
+                return Integer.compare(b, a);
             }
-            return b - a;
+
+            return Integer.compare(freqA, freqB);
         });
 
         // Insert unique elements
