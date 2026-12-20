@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Maxx-06/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Maxx-06/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Maxx-06/leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Maxx-06/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Maxx-06/leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Maxx-06/leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Maxx-06/leetcode/tree/master/0509-fibonacci-number) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Maxx-06/leetcode/tree/master/0258-add-digits) |
 | [1492-the-kth-factor-of-n](https://github.com/Maxx-06/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [2427-number-of-common-factors](https://github.com/Maxx-06/leetcode/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Maxx-06/leetcode/tree/master/0258-add-digits) |
 | [3360-stone-removal-game](https://github.com/Maxx-06/leetcode/tree/master/3360-stone-removal-game) |
 ## Sweep Line
 |  |
