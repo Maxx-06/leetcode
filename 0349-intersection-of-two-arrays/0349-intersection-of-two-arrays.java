@@ -1,26 +1,52 @@
 class Solution {
     public int[] intersection(int[] nums1, int[] nums2) {
-        HashMap<Integer,Integer> hm = new HashMap<>();
-        for(int i=0;i<nums1.length;i++){
-            hm.put(nums1[i],1);
+        int[] map = new int[1000+1];
+
+        for(int x : nums1){
+            map[x] = 1;
         }
         int j=0;
-        for(int i=0;i<nums2.length;i++){
-            if(hm.containsKey(nums2[i]) && hm.get(nums2[i])==1){
+        for(int x : nums2){
+
+            if(map[x] == 1){
+                map[x] = 2;
                 j++;
-                hm.put(nums2[i],2);
             }
         }
-        int []arr = new int[j];
-        int k =0;
-        for (Map.Entry<Integer, Integer> entry : hm.entrySet()) {
-            if (entry.getValue() == 2) {
-                arr[k++] = entry.getKey();
+    
+        int[] arr = new int[j];
+        int k = 0;
+        for(int i=0; i<map.length; i++){
+            if(map[i] == 2){
+                arr[k++] = i;
             }
         }
         return arr;
     }
 }
+// class Solution {
+//     public int[] intersection(int[] nums1, int[] nums2) {
+//         HashMap<Integer,Integer> hm = new HashMap<>();
+//         for(int i=0;i<nums1.length;i++){
+//             hm.put(nums1[i],1);
+//         }
+//         int j=0;
+//         for(int i=0;i<nums2.length;i++){
+//             if(hm.containsKey(nums2[i]) && hm.get(nums2[i])==1){
+//                 j++;
+//                 hm.put(nums2[i],2);
+//             }
+//         }
+//         int []arr = new int[j];
+//         int k =0;
+//         for (Map.Entry<Integer, Integer> entry : hm.entrySet()) {
+//             if (entry.getValue() == 2) {
+//                 arr[k++] = entry.getKey();
+//             }
+//         }
+//         return arr;
+//     }
+// }
 // import java.util.*;
 
 // class Solution {
