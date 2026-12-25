@@ -1,4 +1,26 @@
-
+class Solution {
+    public int[] intersection(int[] nums1, int[] nums2) {
+        HashMap<Integer,Integer> hm = new HashMap<>();
+        for(int i=0;i<nums1.length;i++){
+            hm.put(nums1[i],1);
+        }
+        int j=0;
+        for(int i=0;i<nums2.length;i++){
+            if(hm.containsKey(nums2[i]) && hm.get(nums2[i])==1){
+                j++;
+                hm.put(nums2[i],2);
+            }
+        }
+        int []arr = new int[j];
+        int k =0;
+        for (Map.Entry<Integer, Integer> entry : hm.entrySet()) {
+            if (entry.getValue() == 2) {
+                arr[k++] = entry.getKey();
+            }
+        }
+        return arr;
+    }
+}
 // import java.util.*;
 
 // class Solution {
@@ -85,44 +107,44 @@
 
 
 
-import java.util.*;
+// import java.util.*;
 
-class Solution {
-    public int[] intersection(int[] nums1, int[] nums2) {
+// class Solution {
+//     public int[] intersection(int[] nums1, int[] nums2) {
 
-        Arrays.sort(nums1);
-        Arrays.sort(nums2);
+//         Arrays.sort(nums1);
+//         Arrays.sort(nums2);
 
-        ArrayList<Integer> result = new ArrayList<>();
+//         ArrayList<Integer> result = new ArrayList<>();
 
-        int i = 0;
-        int j = 0;
+//         int i = 0;
+//         int j = 0;
 
-        while (i < nums1.length && j < nums2.length) {
+//         while (i < nums1.length && j < nums2.length) {
 
-            if (nums1[i] == nums2[j]) {
+//             if (nums1[i] == nums2[j]) {
 
-                if (result.isEmpty() ||
-                    result.get(result.size() - 1) != nums1[i]) {
+//                 if (result.isEmpty() ||
+//                     result.get(result.size() - 1) != nums1[i]) {
 
-                    result.add(nums1[i]);
-                }
+//                     result.add(nums1[i]);
+//                 }
 
-                i++;
-                j++;
+//                 i++;
+//                 j++;
 
-            } else if (nums1[i] < nums2[j]) {
+//             } else if (nums1[i] < nums2[j]) {
 
-                i++;
+//                 i++;
 
-            } else {
+//             } else {
 
-                j++;
-            }
-        }
+//                 j++;
+//             }
+//         }
 
-        return result.stream()
-                     .mapToInt(Integer::intValue)
-                     .toArray();
-    }
-}
+//         return result.stream()
+//                      .mapToInt(Integer::intValue)
+//                      .toArray();
+//     }
+// }
